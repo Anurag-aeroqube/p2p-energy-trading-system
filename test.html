@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Test</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+    }
+    .test-btn {
+      background: red;
+      color: white;
+      padding: 20px 40px;
+      border: none;
+      border-radius: 8px;
+      font-size: 20px;
+      cursor: pointer;
+      margin: 10px;
+    }
+    .test-btn:hover {
+      background: darkred;
+    }
+  </style>
+</head>
+<body>
+  <h1>Interactivity Test</h1>
+  <button class="test-btn" onclick="alert('Button works!')">Click Me!</button>
+  <button class="test-btn" onclick="document.body.style.background='lightblue'">Change Background</button>
+  <div id="counter" style="font-size: 24px; margin: 20px;">Clicks: 0</div>
+  
+  <script>
+    let count = 0;
+    document.querySelector('.test-btn').addEventListener('click', function() {
+      count++;
+      document.getElementById('counter').textContent = 'Clicks: ' + count;
+    });
+  </script>
+</body>
+</html>
